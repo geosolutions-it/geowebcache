@@ -4,7 +4,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.geowebcache</groupId>
   <artifactId>geowebcache</artifactId>
-  <version>1.23-EOWS-p3</version>
+  <version>1.23-EOWS-p4</version>
   <packaging>pom</packaging>
   <!-- GWC VERSION -->
   <name>geowebcache</name>
@@ -41,7 +41,7 @@
     <repository>
       <uniqueVersion>false</uniqueVersion>
       <id>geosolutions</id>
-      <url>ftp://demo.geo-solutions.it</url>
+      <url>sftp://maven.geo-solutions.it</url>
     </repository>
   </distributionManagement>
 
@@ -493,12 +493,6 @@
       <url>https://repo.osgeo.org/repository/snapshot/</url>
     </repository>
     <repository>
-      <releases>
-        <enabled>false</enabled>
-      </releases>
-      <snapshots>
-        <enabled>true</enabled>
-      </snapshots>
       <!-- required for use of imageio-ext snapshots during upgrade testing only           -->
       <!-- see property imageio-ext.version                                                -->
       <id>geosolutions</id>
@@ -513,6 +507,24 @@
         <groupId>org.apache.maven.wagon</groupId>
         <artifactId>wagon-ftp</artifactId>
         <version>2.12</version>
+      </extension>
+
+      <!--.............................................-->
+      <!--       geo-solutions (using wagon ftp)       -->
+      <!--.............................................-->
+      <extension>
+        <groupId>org.apache.maven.wagon</groupId>
+        <artifactId>wagon-ssh</artifactId>
+        <version>3.5.3</version>
+      </extension>
+
+      <!--....................................-->
+      <!--        (using wagon webdav)        -->
+      <!--....................................-->
+      <extension>
+        <groupId>org.apache.maven.wagon</groupId>
+        <artifactId>wagon-webdav</artifactId>
+        <version>1.0-beta-2</version>
       </extension>
     </extensions>
 
@@ -666,7 +678,7 @@
             <descriptor>release/war.xml</descriptor>
             <descriptor>release/doc.xml</descriptor>
           </descriptors>
-          <finalName>geowebcache-1.23-EOWS-p3</finalName>
+          <finalName>geowebcache-1.23-EOWS-p4</finalName>
           <outputDirectory>${project.build.directory}/release</outputDirectory>
         </configuration>
       </plugin>
