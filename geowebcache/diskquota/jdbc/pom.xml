@@ -6,7 +6,7 @@
   <parent>
     <groupId>org.geowebcache</groupId>
     <artifactId>gwc-diskquota</artifactId>
-    <version>1.23-EOWS-p4</version>
+    <version>1.23-EOWS-p5</version>
     <!-- GWC VERSION -->
   </parent>
   <groupId>org.geowebcache</groupId>
