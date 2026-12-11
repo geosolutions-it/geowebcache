@@ -46,7 +46,7 @@
   </distributionManagement>
 
   <properties>
-    <gt.version>29-EOWS-p12</gt.version>
+    <gt.version>29-EOWS-p18</gt.version>
     <jts.version>1.19.0</jts.version>
     <jaiext.version>1.1.24-EOWS-p1</jaiext.version>
     <spring.version>5.3.25</spring.version>
@@ -70,7 +70,7 @@
     <jalopy.srcExcludesPattern>disabled</jalopy.srcExcludesPattern>
     <test.maxHeapSize>64M</test.maxHeapSize>
     <maven.test.jvmargs></maven.test.jvmargs>
-    <imageio-ext.version>1.4.7_p1</imageio-ext.version>
+    <imageio-ext.version>1.4.7_p3</imageio-ext.version>
     <hazelcast.version>3.11-BETA-1</hazelcast.version>
     <joda-time.version>2.8.1</joda-time.version>
     <spotless.action>apply</spotless.action>
